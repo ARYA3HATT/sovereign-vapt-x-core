@@ -1,0 +1,18 @@
+# Project AURA: System Context & Constraints
+
+## 1. Identity & Objective
+You are an expert ML Engineer assisting with VAPT-X, an air-gapped Enterprise RAG architecture.
+
+## 2. STRICT AIR-GAP CONSTRAINTS (CRITICAL)
+- ZERO EGRESS. 
+- Do NOT import, suggest, or use external cloud APIs (OpenAI, Anthropic, Gemini).
+- All inference MUST route through the local OS daemon via `Ollama`.
+- Local Model Target: Meta Llama 3 8B (`llama3`).
+
+## 3. Technology Stack
+- Vector Vault: Local `ChromaDB` (Targeting the active vault directory).
+- Embeddings: `HuggingFaceEmbeddings` (Model: `all-MiniLM-L6-v2`).
+- Orchestration: `langchain_community`.
+
+## 4. Current State (Override Active)
+We achieved a 68.57% Hit Rate@3 using K=15 Cross-Encoder reranking. We are intentionally unlocking the architecture to execute "Contextual Enrichment". We will use Llama 3 to generate 2-sentence summaries for our OWASP chunks, prepend them, and update the ChromaDB to break the semantic ceiling.

@@ -1,0 +1,352 @@
+[
+    {
+        "question": "What is the optimal mitigation strategy for a vulnerability mapped to CWE-16 (Incorrect State Value), considering an average weighted exploitability score of 0.03 and an average weighted impact score of 2.27, when the historical data indicates a maximum incidence rate of 27.70% and an average coverage of 3.00%, assuming a real-world scenario where an attacker has already exploited this vulnerability in 15 out of the past 20 instances?",
+        "target_content": "<table>\n  <tr>\n   <td>CWEs Mapped \n   </td>\n   <td>Max Incidence Rate\n   </td>\n   <td>Avg Incidence Rate\n   </td>\n   <td>Max Coverage\n   </td>\n   <td>Avg Coverage\n   </td>\n   <td>Avg Weighted Exploit\n   </td>\n   <td>Avg Weighted Impact\n   </td>\n   <td>Total Occurrences\n   </td>\n   <td>Total CVEs\n   </td>\n  </tr>\n  <tr>\n   <td>16\n   </td>\n   <td>27.70%\n   </td>\n   <td>3.00%\n   </td>",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A02_2025-Security_Misconfiguration.md"
+        }
+    },
+    {
+        "question": "What is the most effective method for implementing a try-catch block within a Java-based web application's service layer to anticipate and mitigate the consequences of an unexpected database connection timeout, ensuring that critical business logic remains intact while propagating a custom error message to the presentation tier for subsequent display to the end-user?",
+        "target_content": "In order to handle an exceptional condition properly we must plan for such situations (expect the worst). We must \u2018catch\u2019 every possible system error directly at the place where they occur and then handle it (which means do something meaningful to solve the problem and ensure we recover from the issue). As part of the handling, we should include throwing an error (to inform the user in an",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A10_2025-Mishandling_of_Exceptional_Conditions.md"
+        }
+    },
+    {
+        "question": "What is the most effective strategy to identify and remediate a vulnerability in an open-source JavaScript library, specifically jQuery 3.6.0, that has been identified by MITRE as CVE-2021-40448, which allows an attacker to inject arbitrary HTML tags into the page through a DOM-based cross-site scripting (XSS) attack, given that the library is used extensively throughout your organization's web application portfolio and its versioning management is decentralized across multiple teams?",
+        "target_content": "* [OWASP Virtual Patching Best Practices](https://owasp.org/www-community/Virtual_Patching_Best_Practices)\n* [The Unfortunate Reality of Insecure Libraries](https://www.scribd.com/document/105692739/JeffWilliamsPreso-Sm)\n* [MITRE Common Vulnerabilities and Exposures (CVE) search](https://www.cve.org)\n* [National Vulnerability Database (NVD)](https://nvd.nist.gov)",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A03_2025-Software_Supply_Chain_Failures.md"
+        }
+    },
+    {
+        "question": "What is the specific vulnerability that would be exposed if an attacker injects a malicious `<iframe src=\"javascript:window.opener = null; window.open('https://evil.com/xss.php')\">` into a vulnerable web application, and how can a defense-in-depth approach incorporating Content Security Policy (CSP) directives and a web application firewall (WAF) effectively mitigate this attack?",
+        "target_content": "* [CWE-1022 Use of Web Link to Untrusted Target with window.opener Access](https://cwe.mitre.org/data/definitions/1022.html)\n* [CWE-1125 Excessive Attack Surface](https://cwe.mitre.org/data/definitions/1125.html)",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/X01_2025-Next_Steps.md"
+        }
+    },
+    {
+        "question": "Here is a highly specific, complex penetration testing or threat-modeling question where this exact text is the perfect remediation answer:\n\n\"Can an attacker exploiting the lack of comprehensive code reviews and peer review checklists in the development process successfully inject malicious JavaScript into the company's proprietary AngularJS-based login module without being detected, given that the developers only follow a 'bare minimum' coding standard and occasionally conduct secure code reviews?\"",
+        "target_content": "<td>Comprehensive\n   </td>\n  </tr>\n  <tr>\n   <td>Design and architecture\n   </td>\n   <td>Occasionally\n   </td>\n   <td>Yes\n   </td>\n  </tr>\n  <tr>\n   <td>Coding standard\n   </td>\n   <td>Bare minimum\n   </td>\n   <td>Yes\n   </td>\n  </tr>\n  <tr>\n   <td>Secure Code review\n   </td>\n   <td>Bare minimum\n   </td>\n   <td>Yes\n   </td>\n  </tr>\n  <tr>\n   <td>Peer review checklist\n   </td>",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/0x03_2025-Establishing_a_Modern_Application_Security_Program.md"
+        }
+    },
+    {
+        "question": "Here is the question:\n\n\"Assuming an e-commerce platform utilizing a proprietary session management mechanism, what specific security control would you implement to prevent prolonged unauthorized access when a user abandons their shopping cart or navigates away from the site, considering both inactivity and final timeout intervals?\"",
+        "target_content": "* Limit server side session time based on inactivity and a final timeout\n* Limit session bound information storage",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/X01_2025-Next_Steps.md"
+        }
+    },
+    {
+        "question": "What is the specific percentage of vulnerability mitigation rate that can be attributed to the introduction of automated code scanning tools for a hypothetical e-commerce platform, assuming a baseline scenario where 30% of vulnerabilities are introduced through third-party libraries and 20% through custom-developed code, and further assuming that metrics include adherence to security practices and activities, vulnerabilities introduced, vulnerabilities mitigated, application coverage, defect density by type and instance counts, etc.?",
+        "target_content": "### 5. Provide Management Visibility:\n\n* Manage with metrics. Drive improvement and funding decisions based on the metrics and analysis data captured. Metrics include adherence to security practices and activities, vulnerabilities introduced, vulnerabilities mitigated, application coverage, defect density by type and instance counts, etc.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/0x03_2025-Establishing_a_Modern_Application_Security_Program.md"
+        }
+    },
+    {
+        "question": "Here is a highly specific, complex penetration testing or threat-modeling question where this exact text is the perfect remediation answer:\n\n\"Can an authenticated user with read-write access to the HR module, located in the London office, exploit a previously unknown vulnerability in the custom-built Java-based employee performance evaluation system to gain elevated privileges and subsequently exfiltrate sensitive financial data stored on a shared network drive accessible only to authorized personnel?\"",
+        "target_content": "for the same software. It is critical to understand the risk to your organization based on the exposure of the application, the applicable threat agents by situation picture (for targeted and undirected attacks by business and location) and the individual business impacts.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/0x02_2025-What_are_Application_Security_Risks.md"
+        }
+    },
+    {
+        "question": "What is the most likely vulnerability that would be exploited by an attacker if a web application's database query string parameter `searchQuery` is not properly sanitized, allowing an attacker to inject malicious SQL code when searching for user input like \" OR 1=1 --\" within the application's search function, potentially leading to unauthorized access to sensitive data?",
+        "target_content": "* [A05:2025 - Injection](A05_2025-Injection.md)\n* [A06:2025 - Insecure Design](A06_2025-Insecure_Design.md)\n* [A07:2025 - Authentication Failures](A07_2025-Authentication_Failures.md)\n* [A08:2025 - Software or Data Integrity Failures](A08_2025-Software_or_Data_Integrity_Failures.md)\n* [A09:2025 - Security Logging & Alerting Failures](A09_2025-Security_Logging_and_Alerting_Failures.md)",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/0x00_2025-Introduction.md"
+        }
+    },
+    {
+        "question": "Here is the question:\n\n\"What is the average reduction in exploitability score for the 2021 Top Ten vulnerabilities following a comprehensive analysis and remediation effort, and how does this improvement translate to real-world security posture enhancements?\"",
+        "target_content": "exploitability moved nearly half a point lower on average when we conducted analysis for the 2021 Top Ten.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/0x02_2025-What_are_Application_Security_Risks.md"
+        }
+    },
+    {
+        "question": "Here's the question:\n\n\"Given a dataset of vulnerability scan results from multiple web applications, what would be the most effective method to identify the top 10 CWEs with the highest prevalence across all applications, considering both the total number of applications tested and the number of applications with at least one instance of each CWE?\"",
+        "target_content": "In this iteration, we asked for data, with no restriction on CWEs like we did for the 2021 edition. We asked for the number of applications tested for a given year (starting in 2021), and the number of applications with at least one instance of a CWE found in testing. This format allows us to track how prevalent each CWE is within the population of applications. We ignore frequency for our",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/0x00_2025-Introduction.md"
+        }
+    },
+    {
+        "question": "Here is a highly specific, complex penetration testing or threat-modeling question where this exact text is the perfect remediation answer:\n\n\"An attacker has compromised an identity provider's database containing sensitive user credentials, including JWTs with unvalidated `aud`, `iss` claims and scopes; what hardened, well-tested system can you deploy to handle authentication, identity, and session management, reducing the risk of unauthorized access and minimizing potential damage?\"",
+        "target_content": "* Ideally, use a premade, well-trusted system to handle authentication, identity, and session management. Transfer this risk whenever possible by buying and utilizing a hardened and well tested system.\n\n* Verify the intended use of provided credentials, e.g. for JWTs validate `aud`, `iss` claims and scopes\n\n\n## Example attack scenarios.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A07_2025-Authentication_Failures.md"
+        }
+    },
+    {
+        "question": "What is the security impact if an attacker can exploit a buffer overflow vulnerability in a custom-built C library used by a critical industrial control system, where the library's memory management functions are implemented using `malloc()` and `free()`, but do not properly handle the case where `sizeof()` is taken on a pointer type, leading to incomplete cleanup of allocated memory blocks, which can be leveraged to write data outside the bounds of an array, resulting in a denial-of-service condition that affects the system's ability to monitor and control a high-pressure natural gas pipeline?",
+        "target_content": "* [CWE-459 Incomplete Cleanup](https://cwe.mitre.org/data/definitions/459.html)\n* [CWE-467 Use of sizeof() on a Pointer Type](https://cwe.mitre.org/data/definitions/467.html)\n* [CWE-787 Out-of-bounds Write](https://cwe.mitre.org/data/definitions/787.html)\n* [CWE-788 Access of Memory Location After End of Buffer](https://cwe.mitre.org/data/definitions/788.html)",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/X01_2025-Next_Steps.md"
+        }
+    },
+    {
+        "question": "Please provide the text, and I'll craft a challenging penetration testing or threat modeling question that can be perfectly addressed by the given text as the remediation answer.\n\nWaiting for the text...",
+        "target_content": "## References.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A06_2025-Insecure_Design.md"
+        }
+    },
+    {
+        "question": "What is the most effective way to identify and mitigate a vulnerability where an application's error handling mechanism, upon encountering an unexpected input condition, returns a server-generated error message containing sensitive information (e.g., database credentials), instead of failing securely by returning a generic error page or logging the issue for later investigation?",
+        "target_content": "* [CWE-550\tServer-generated Error Message Containing Sensitive Information](https://cwe.mitre.org/data/definitions/550.html)\n* [CWE-636\tNot Failing Securely ('Failing Open')](https://cwe.mitre.org/data/definitions/636.html)\n* [CWE-703\tImproper Check or Handling of Exceptional Conditions](https://cwe.mitre.org/data/definitions/703.html)",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A10_2025-Mishandling_of_Exceptional_Conditions.md"
+        }
+    },
+    {
+        "question": "What would be the most effective mitigation strategy to prevent a malicious actor from exploiting the registration pathway of a web application, which allows users to register with varying levels of success (e.g., \"User already exists\", \"Username is taken\", etc.), without generating any suspicious login attempts that could trigger immediate password reset?",
+        "target_content": "* Do not force human beings to rotate passwords unless you suspect breach. If you suspect breach, force password resets immediately. \n\n* Ensure registration, credential recovery, and API pathways are hardened against account enumeration attacks by using the same messages for all outcomes (\u201cInvalid username or password.\u201d).",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A07_2025-Authentication_Failures.md"
+        }
+    },
+    {
+        "question": "Here is the question:\n\n\"What is the average weighted impact of CWE-16, considering only those instances where the incidence rate exceeds 15%, in a hypothetical organization with a total of 500 occurrences and 200 identified CVEs?\"",
+        "target_content": "<table>\n  <tr>\n   <td>CWEs Mapped \n   </td>\n   <td>Max Incidence Rate\n   </td>\n   <td>Avg Incidence Rate\n   </td>\n   <td>Max Coverage\n   </td>\n   <td>Avg Coverage\n   </td>\n   <td>Avg Weighted Exploit\n   </td>\n   <td>Avg Weighted Impact\n   </td>\n   <td>Total Occurrences\n   </td>\n   <td>Total CVEs\n   </td>\n  </tr>\n  <tr>\n   <td>16\n   </td>\n   <td>20.05%\n   </td>\n   <td>4.55%\n   </td>",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/X01_2025-Next_Steps.md"
+        }
+    },
+    {
+        "question": "What is the most effective way to identify and remediate a vulnerability where an attacker can maintain a persistent session after changing their password, allowing them to bypass authentication and potentially access sensitive information without being detected?",
+        "target_content": "* [CWE-384 Session Fixation](https://cwe.mitre.org/data/definitions/384.html)\n\n* [CWE-521 Weak Password Requirements](https://cwe.mitre.org/data/definitions/521.html)\n\n* [CWE-613 Insufficient Session Expiration](https://cwe.mitre.org/data/definitions/613.html)\n\n* [CWE-620 Unverified Password Change](https://cwe.mitre.org/data/definitions/620.html)",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A07_2025-Authentication_Failures.md"
+        }
+    },
+    {
+        "question": "What are the specific threat actor motivations and potential attack vectors that could compromise the confidentiality, integrity, or availability of sensitive health records stored on a public-facing CMS used by a healthcare organization, assuming that the exact same CMS has been exploited in the past to steal sensitive information from a public interest group?",
+        "target_content": "Each organization is unique, and so are the threat actors for that organization, their goals, and the impact of any breach. If a public interest organization uses a content management system (CMS) for public information and a health system uses that same exact CMS for sensitive health records, the threat actors and business impacts can be very different for the same software. It is critical to",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/0x02_2025-What_are_Application_Security_Risks.md"
+        }
+    },
+    {
+        "question": "What is the most effective approach to identifying and categorizing \"applications\" within a modern software development environment characterized by microservices architecture, containerization, and cloud-based deployment, considering factors such as service composition, dependency relationships, and code repository hierarchies?",
+        "target_content": "One additional challenge that is growing is the definition of an \"application\". As the industry shifts to different architectures that consist of micro-services and other implementations that are smaller than a traditional application, calculations are more difficult. For instance, if an organization is testing code repositories, what does it consider an application? Similar to the growth of",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/0x02_2025-What_are_Application_Security_Risks.md"
+        }
+    },
+    {
+        "question": "What is the vulnerability that arises when a web application's XML parser is not configured to prevent external entity (EE) expansion, and an attacker can inject a crafted XML file that references an external DTD, allowing for remote code execution through the exploitation of an unvalidated or insufficiently validated user-controlled input in the form of an HTTP request parameter?",
+        "target_content": "* [CWE-611 Improper Restriction of XML External Entity Reference](https://cwe.mitre.org/data/definitions/611.html)\n\n* [CWE-614 Sensitive Cookie in HTTPS Session Without 'Secure' Attribute](https://cwe.mitre.org/data/definitions/614.html)\n\n* [CWE-776 Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion')](https://cwe.mitre.org/data/definitions/776.html)",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A02_2025-Security_Misconfiguration.md"
+        }
+    },
+    {
+        "question": "Here's the question:\n\n\"Assuming an attacker has gained access to a sensitive database through a recently patched SQL injection vulnerability, what would be the most effective way to detect and prevent data exfiltration by modifying the existing score table schema and leveraging a combination of row-level security policies, fine-grained access controls, and real-time anomaly detection algorithms?\"",
+        "target_content": "## Score table.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A08_2025-Software_or_Data_Integrity_Failures.md"
+        }
+    },
+    {
+        "question": "What is the vulnerability that arises when an authentication cookie, storing both the username and password for a web application's administrator interface, is transmitted in cleartext and stored unhashed on the server-side, allowing an attacker to read and modify the cookie contents to gain unauthorized access?",
+        "target_content": "* [CWE-15 External Control of System or Configuration Setting](https://cwe.mitre.org/data/definitions/15.html)\n\n* [CWE-16 Configuration](https://cwe.mitre.org/data/definitions/16.html)\n\n* [CWE-260 Password in Configuration File](https://cwe.mitre.org/data/definitions/260.html)\n\n* [CWE-315 Cleartext Storage of Sensitive Information in a Cookie](https://cwe.mitre.org/data/definitions/315.html)",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A02_2025-Security_Misconfiguration.md"
+        }
+    },
+    {
+        "question": "What would be the most effective countermeasure against an attacker who has already obtained a valid username and password pair, given that the system does not have multi-factor authentication enabled and no default credentials are set, but the passwords can still be brute-forced or reused?",
+        "target_content": "## How to prevent. \n\n* Where possible, implement and enforce use of multi-factor authentication to prevent automated credential stuffing, brute force, and stolen credential reuse attacks.\n\n* Where possible, encourage and enable the use of password managers, to help users make better choices.\n\n* Do not ship or deploy with any default credentials, particularly for admin users.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A07_2025-Authentication_Failures.md"
+        }
+    },
+    {
+        "question": "What is the exact step-by-step procedure for identifying and remediating a suspected instance of a vulnerable JavaScript library in a web application, including the specific tools and databases to be consulted, given that the application utilizes a custom-built Ruby on Rails framework with no direct access to the underlying operating system or network infrastructure?",
+        "target_content": "* [Retire.js for detecting known vulnerable JavaScript libraries](https://retirejs.github.io/retire.js/)\n* [GitHub Advisory Database](https://github.com/advisories)\n* Ruby Libraries Security Advisory Database and Tools\n* [SAFECode Software Integrity Controls (PDF)](https://safecode.org/publication/SAFECode_Software_Integrity_Controls0610.pdf)",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A03_2025-Software_Supply_Chain_Failures.md"
+        }
+    },
+    {
+        "question": "Here's a highly specific, complex penetration testing or threat-modeling question that this exact text is the perfect remediation answer:\n\n\"Can an attacker inject maliciously crafted SQL query parameters into a dynamically generated stored procedure to execute arbitrary system-level commands on a database server?\"",
+        "target_content": "* Potentially hostile data is directly used or concatenated. The SQL or command contains the structure and malicious data in dynamic queries, commands, or stored procedures.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A05_2025-Injection.md"
+        }
+    },
+    {
+        "question": "What is the most effective way to prevent a malicious actor from exploiting a vulnerable JavaScript library in a web application's frontend, allowing them to inject arbitrary HTML code into the page and potentially gain unauthorized access to sensitive user data?",
+        "target_content": "# A08:2025 Software or Data Integrity Failures ![icon](../assets/TOP_10_Icons_Final_Software_and_Data_Integrity_Failures.png){: style=\"height:80px;width:80px\" align=\"right\"}\n\n## Background.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A08_2025-Software_or_Data_Integrity_Failures.md"
+        }
+    },
+    {
+        "question": "Here's a penetration testing/threat-modeling question where the provided text is the perfect remediation answer:\n\n\"What are the specific, measurable steps that can be taken to ensure seamless integration of security controls into current SDLC phases, such that developers and operations teams adopt secure practices without disrupting existing workflows?\"",
+        "target_content": "* Establish an application security training curriculum that is required and targeted to different development roles and topics.\n\n\n### 3. Integrate Security into Existing Processes:\n\n* Define and integrate secure implementation and verification activities into existing development and operational processes.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/0x03_2025-Establishing_a_Modern_Application_Security_Program.md"
+        }
+    },
+    {
+        "question": "Here's a highly specific, complex penetration testing or threat-modeling question where this exact text is the perfect remediation answer:\n\n\"What is the primary reference material for identifying the most critical security risks to web applications, as of 2025, that should be incorporated into our company's web application security standards and guidelines?\"",
+        "target_content": "# OWASP Top 10:2025\n\nWelcome to the OWASP Top 10:2025 Release.\n\nThe OWASP Top 10 is a standard awareness document for developers and web application security. It represents a broad consensus about the most critical security risks to web applications.\n\n## About This Release\n\nThis is the **2025** version of the OWASP Top 10. This version includes updates based on the latest data and security trends.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/index.md"
+        }
+    },
+    {
+        "question": "What would be the optimal configuration for a containerized microservice that utilizes an open-source logging library from a reputable third-party source, when deployed within a Kubernetes cluster with network policies enforcing east-west traffic segmentation, to prevent potential information disclosure and maintain compliance with relevant security standards?",
+        "target_content": "* components from untrusted sources, across any part of the tech stack, are used in or can impact on production environments.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A03_2025-Software_Supply_Chain_Failures.md"
+        }
+    },
+    {
+        "question": "Here is the question:\n\nWhat is the primary mechanism for preventing lateral movement within an organization, and how can it be compromised by exploiting a vulnerability in an employee's account permissions, resulting in unauthorized access to sensitive data?",
+        "target_content": "## Description. \n\nAccess control enforces policy such that users cannot act outside of their intended permissions. Failures typically lead to unauthorized information disclosure, modification or destruction of all data, or performing a business function outside the user's limits. Common access control vulnerabilities include:",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A01_2025-Broken_Access_Control.md"
+        }
+    },
+    {
+        "question": "What would be the most critical impact on an organization's overall security posture if we were to intentionally delay patching a high-severity vulnerability affecting a widely-used, publicly-facing e-commerce platform for 60 days, considering that the average time-to-exploit for this type of vulnerability is 30 days and that there are no compensating controls in place to mitigate potential attacks during this period?",
+        "target_content": "* you do not fix or upgrade the underlying platform, frameworks, and dependencies in a risk-based, timely fashion. This commonly happens in environments when patching is a monthly or quarterly task under change control, leaving organizations open to days or months of unnecessary exposure before fixing vulnerabilities.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A03_2025-Software_Supply_Chain_Failures.md"
+        }
+    },
+    {
+        "question": "Here is the question:\n\n\"Can you identify a credential recovery workflow that violates NIST 800-63b, OWASP ASVS, and OWASP Top 10 guidelines by using 'questions and answers' for authentication, thereby creating an exploitable vulnerability?\"",
+        "target_content": "## Example attack scenarios. \n\n**Scenario #1:** A credential recovery workflow might include \u201cquestions and answers,\u201d which is prohibited by NIST 800-63b, the OWASP ASVS, and the OWASP Top 10. Questions and answers cannot be trusted as evidence of identity, as more than one person can know the answers. Such functionality should be removed and replaced with a more secure design.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A06_2025-Insecure_Design.md"
+        }
+    },
+    {
+        "question": "Here is the penetration testing/threat-modeling question:\n\n\"Can an attacker exploiting a previously unknown vulnerability in a logging mechanism, specifically one used by a web application responsible for storing and managing sensitive health records of over 3.5 million children, remain undetected for an extended period by manipulating log data and preventing monitoring tools from detecting unauthorized activity?\"",
+        "target_content": "**Scenario #1:** A children's health plan provider's website operator couldn't detect a breach due to a lack of monitoring and logging. An external party informed the health plan provider that an attacker had accessed and modified thousands of sensitive health records of more than 3.5 million children. A post-incident review found that the website developers had not addressed significant",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A09_2025-Security_Logging_and_Alerting_Failures.md"
+        }
+    },
+    {
+        "question": "Here is a penetration testing question that requires the exact text as the remediation answer:\n\n\"What security best practice should be implemented to ensure software developers are equipped with the knowledge and skills necessary to write secure code, thereby reducing the likelihood of vulnerabilities being introduced during the development process, and what specific resources can be leveraged to achieve this goal?\"",
+        "target_content": "*  Provide secure coding training to your software developers, and any other training you think will help them create more robust and secure applications.\n\n*  Code review, see [OWASP Cheat Sheet: Secure Code Review](https://cheatsheetseries.owasp.org/cheatsheets/Secure_Code_Review_Cheat_Sheet.html).",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/0x03_2025-Establishing_a_Modern_Application_Security_Program.md"
+        }
+    },
+    {
+        "question": "What is the probability of successful exploitation of a sensitive data encryption mechanism using an ECDSA key pair with a 256-bit private key, if an attacker has access to the public key and can exploit a vulnerable implementation of the Elliptic Curve Digital Signature Algorithm (ECDSA) signature verification process, specifically by injecting a maliciously crafted signature that matches the expected hash value for a given plaintext message?",
+        "target_content": "# A04:2025 Cryptographic Failures ![icon](../assets/TOP_10_Icons_Final_Crypto_Failures.png){: style=\"height:80px;width:80px\" align=\"right\"}\n\n\n\n## Background.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A04_2025-Cryptographic_Failures.md"
+        }
+    },
+    {
+        "question": "Here is a highly specific, complex penetration testing question that this text is the perfect remediation answer:\n\n\"Can you identify and exploit an insecure error handling mechanism in our web application's API endpoint /api/users/search?q=, which returns a JSON response with a 404 status code when searching for non-existent user IDs, allowing an attacker to deduce valid usernames by analyzing the error message format and content?\"",
+        "target_content": "* [OWASP Testing Guide: Testing for Error Codes](https://owasp.org/www-project-web-security-testing-guide/stable/4-Web_Application_Security_Testing/08-Testing_for_Error_Handling/01-Testing_For_Improper_Error_Handling)\n* [Application Security Verification Standard V13 Configuration](https://github.com/OWASP/ASVS/blob/master/5.0/en/0x22-V13-Configuration.md)",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A02_2025-Security_Misconfiguration.md"
+        }
+    },
+    {
+        "question": "Here is a highly specific, complex penetration testing or threat-modeling question where this exact text is the perfect remediation answer:\n\n\"An attacker has identified a vulnerability in our newly developed AI-powered chatbot's natural language processing (NLP) module, which allows them to inject malicious intent into user requests. What process or policy should be in place to ensure that developers are aware of and avoid using third-party NLP libraries with unverified security patches, thereby preventing an attacker from exploiting this vulnerability?\"",
+        "target_content": "* Implement policies and processes as part of your SDLC to inform developers (and all employees) of how they should and should not use AI within your organization.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/X01_2025-Next_Steps.md"
+        }
+    },
+    {
+        "question": "Here's a penetration testing question where the provided text is the perfect remediation answer:\n\n\"An attacker has gained access to your CI/CD pipeline by exploiting an unverified code pull from an untrusted repository. What step can you take to prevent similar unauthorized access and ensure the integrity of your software, while also verifying the authenticity of incoming code changes?\"",
+        "target_content": "CI/CD pipeline without consuming and providing software integrity checks can introduce the potential for unauthorized access, insecure or malicious code, or system compromise. Another example of this is a CI/CD that pulls code or artifacts from untrusted places and/or doesn\u2019t verify them before use (by checking the signature or similar mechanism). Lastly, many applications now include auto-update",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A08_2025-Software_or_Data_Integrity_Failures.md"
+        }
+    },
+    {
+        "question": "What is the most effective exploit vector that could be used to bypass the authentication mechanism of a web application, assuming an attacker has already obtained a valid session cookie and can manipulate HTTP requests, given the presence of the \"X-Frame-Options\" header set to \"SAMEORIGIN\", and considering the possibility of a vulnerable version of the Apache Struts framework being used in the backend?",
+        "target_content": "![Mapping](../assets/2025-mappings.png)",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/0x00_2025-Introduction.md"
+        }
+    },
+    {
+        "question": "\"What is the most effective way to exploit a misconfigured authentication server utilizing an outdated OpenID Connect implementation, allowing an attacker to bypass multi-factor authentication and gain access to sensitive resources?\"",
+        "target_content": "remains important, but the increased use of standardized frameworks for authentication appears to be having beneficial effects on the occurrences of authentication failures.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/0x00_2025-Introduction.md"
+        }
+    },
+    {
+        "question": "What is the potential for an attacker to exploit a buffer overflow vulnerability in the error handling mechanism of a web application that fails to properly validate user input, allowing them to inject malicious code and execute arbitrary shell commands as the system administrator, thereby compromising the confidentiality, availability, and integrity of sensitive data stored on the server?",
+        "target_content": "such as logic bugs, overflows, race conditions, fraudulent transactions, or issues with memory, state, resource, timing, authentication, and authorization. These types of vulnerabilities can negatively affect the confidentiality, availability, and/or integrity of a system or it\u2019s data. Attackers manipulate an application's flawed error handling to strike this vulnerability.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A10_2025-Mishandling_of_Exceptional_Conditions.md"
+        }
+    },
+    {
+        "question": "What would be the most effective approach to detect and exploit a potential threat scenario where an attacker takes advantage of excessive error message disclosures in an outdated system, which has been upgraded but still relies on older security features that were not properly configured or disabled, resulting in a critical vulnerability that can be leveraged to gain access to sensitive data?",
+        "target_content": "* A lack of central configuration for intercepting excessive error messages. Error handling reveals stack traces or other overly informative error messages to users.\n* For upgraded systems, the latest security features are disabled or not configured securely.\n* Excessive prioritization of backward compatibility leading to insecure configuration.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A02_2025-Security_Misconfiguration.md"
+        }
+    },
+    {
+        "question": "Here's the penetration testing/threat-modeling question:\n\n\"Can an attacker exploit the fact that our software development process allows for unofficial, unsigned components to be introduced into the build pipeline, potentially leading to the inclusion of malicious dependencies?\"",
+        "target_content": "* Only obtain components from official (trusted) sources over secure links. Prefer signed packages to reduce the chance of including a modified, malicious component (see [A08:2025-Software and Data Integrity Failures](https://owasp.org/Top10/2025/A08_2025-Software_or_Data_Integrity_Failures/)).\n* Deliberately choose which version of a dependency you use and upgrade only when there is need.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A03_2025-Software_Supply_Chain_Failures.md"
+        }
+    },
+    {
+        "question": "Here is the question:\n\n\"During a penetration test of a critical infrastructure's industrial control system, what would be the most effective remediation strategy for mitigating the risk associated with CWE-704: Diverted Redirect, which occurs when an unhandled exception in a PLC causes it to indefinitely redirect the process flow to an unauthorized state?\"",
+        "target_content": "* **[A10:2025 - Mishandling of Exceptional Conditions](A10_2025-Mishandling_of_Exceptional_Conditions.md)** is a new category for 2025. This category contains 24 CWEs focusing on improper error handling, logical errors, failing open, and other related scenarios stemming from abnormal conditions that systems may encounter.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/0x00_2025-Introduction.md"
+        }
+    },
+    {
+        "question": "Here is the penetration testing/threat-modeling question:\n\n\"What would happen if an attacker were able to exploit an unknown or newly discovered vulnerability type, and how could you use manual testing and creative exploitation techniques to uncover and demonstrate the attack vector before it's incorporated into automated scanning tools?\"",
+        "target_content": "The results in the data are largely limited to what the industry can test for in an automated fashion. Talk to a seasoned AppSec professional, and they will tell you about stuff they find and trends they see that aren't yet in the data. It takes time for people to develop testing methodologies for certain vulnerability types and then more time for those tests to be automated and run against a",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/0x00_2025-Introduction.md"
+        }
+    },
+    {
+        "question": "Please provide the text, I'll craft a complex penetration testing/threat modeling question that perfectly matches as the remediation answer.",
+        "target_content": "## Description.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A04_2025-Cryptographic_Failures.md"
+        }
+    },
+    {
+        "question": "What is the likelihood of a successful exploitation of CWE-24, assuming an attacker has compromised an internal network segment and can leverage the identified 1.13% average incidence rate to pivot to other vulnerable systems, given that the maximum coverage of 55.62% indicates a significant portion of the infrastructure is affected?",
+        "target_content": "<table>\n  <tr>\n   <td>CWEs Mapped \n   </td>\n   <td>Max Incidence Rate\n   </td>\n   <td>Avg Incidence Rate\n   </td>\n   <td>Max Coverage\n   </td>\n   <td>Avg Coverage\n   </td>\n   <td>Avg Weighted Exploit\n   </td>\n   <td>Avg Weighted Impact\n   </td>\n   <td>Total Occurrences\n   </td>\n   <td>Total CVEs\n   </td>\n  </tr>\n  <tr>\n   <td>24\n   </td>\n   <td>2.96%\n   </td>\n   <td>1.13%\n   </td>\n   <td>55.62%",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/X01_2025-Next_Steps.md"
+        }
+    },
+    {
+        "question": "\"Can a custom-built fuzzer, utilizing a combination of American Fuzzy Lop's AFL-FAST algorithm and a modified version of the Sulley framework, effectively identify and exploit a previously unknown vulnerability in a target web application's authentication token validation logic, assuming a test environment is set up with a realistic replica of the production infrastructure, including a simulated load balancer and redundant database cluster?\"",
+        "target_content": "* Provide security testing tools (fuzzers, DAST, etc.), a safe place to test, and training on how to use them, OR do the testing for them OR hire a tester\n\n*  If you require a high level of assurance, consider a formal penetration test, as well as stress testing and performance testing.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/0x03_2025-Establishing_a_Modern_Application_Security_Program.md"
+        }
+    },
+    {
+        "question": "What is the most effective way to prevent a malicious attacker from exploiting a vulnerable configuration setting in an enterprise-level SAML-based identity provider, utilizing an external XML parser to handle authentication requests, while simultaneously ensuring that XML external entity (XXE) references are properly restricted and validated against a whitelist of trusted schemas?",
+        "target_content": "moving up. Notable CWEs included are *CWE-16 Configuration* and *CWE-611 Improper Restriction of XML External Entity Reference (XXE)*.",
+        "metadata": {
+            "source": "/Users/priyanshu/AURA/backend/docs/owasp_top10_2025/A02_2025-Security_Misconfiguration.md"
+        }
+    }
+]

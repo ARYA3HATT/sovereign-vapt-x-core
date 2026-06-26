@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-nmap
+langchain
+langchain-community
+langchain-huggingface
+chromadb
+reportlab
+requests
+pydantic

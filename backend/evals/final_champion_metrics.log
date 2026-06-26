@@ -1,0 +1,67 @@
+
+======================================================================
+[01/50] [VALID] Hit: 0 | RR: 0.00
+[02/50] [VALID] Hit: 1 | RR: 0.50
+[03/50] [VALID] Hit: 1 | RR: 0.33
+[04/50] [VALID] Hit: 0 | RR: 0.00
+[05/50] [VALID] Hit: 0 | RR: 0.00
+[06/50] [VALID] Hit: 1 | RR: 0.50
+[07/50] [VALID] Hit: 0 | RR: 0.00
+[08/50] [VALID] Hit: 0 | RR: 0.00
+[09/50] [VALID] Hit: 0 | RR: 0.00
+[10/50] [VALID] Hit: 1 | RR: 1.00
+[11/50] [VALID] Hit: 1 | RR: 1.00
+[12/50] [VALID] Hit: 1 | RR: 0.50
+[13/50] [VALID] Hit: 0 | RR: 0.00
+[14/50] [VALID] Hit: 0 | RR: 0.00
+[15/50] [VALID] Hit: 0 | RR: 0.00
+[16/50] [VALID] Hit: 0 | RR: 0.00
+[17/50] [VALID] Hit: 1 | RR: 0.33
+[18/50] [VALID] Hit: 0 | RR: 0.00
+[19/50] [VALID] Hit: 1 | RR: 1.00
+[20/50] [VALID] Hit: 1 | RR: 1.00
+[21/50] [VALID] Hit: 0 | RR: 0.00
+[22/50] [VALID] Hit: 0 | RR: 0.00
+[23/50] [VALID] Hit: 0 | RR: 0.00
+[24/50] [VALID] Hit: 1 | RR: 0.50
+[25/50] [VALID] Hit: 1 | RR: 1.00
+[26/50] [VALID] Hit: 0 | RR: 0.00
+[27/50] [VALID] Hit: 0 | RR: 0.00
+[28/50] [VALID] Hit: 1 | RR: 0.50
+[29/50] [VALID] Hit: 0 | RR: 0.00
+[30/50] [VALID] Hit: 0 | RR: 0.00
+[31/50] [VALID] Hit: 0 | RR: 0.00
+[32/50] [VALID] Hit: 0 | RR: 0.00
+[33/50] [VALID] Hit: 1 | RR: 1.00
+[34/50] [VALID] Hit: 0 | RR: 0.00
+[35/50] [VALID] Hit: 0 | RR: 0.00
+[36/50] [EXCLUDED] Hit: 1 | RR: 0.50
+[37/50] [EXCLUDED] Hit: 0 | RR: 0.00
+[38/50] [EXCLUDED] Hit: 0 | RR: 0.00
+[39/50] [EXCLUDED] Hit: 1 | RR: 1.00
+[40/50] [EXCLUDED] Hit: 0 | RR: 0.00
+[41/50] [EXCLUDED] Hit: 1 | RR: 0.33
+[42/50] [EXCLUDED] Hit: 1 | RR: 0.33
+[43/50] [EXCLUDED] Hit: 1 | RR: 0.33
+[44/50] [EXCLUDED] Hit: 1 | RR: 0.50
+[45/50] [EXCLUDED] Hit: 0 | RR: 0.00
+[46/50] [EXCLUDED] Hit: 0 | RR: 0.00
+[47/50] [EXCLUDED] Hit: 0 | RR: 0.00
+[48/50] [EXCLUDED] Hit: 0 | RR: 0.00
+[49/50] [EXCLUDED] Hit: 1 | RR: 1.00
+[50/50] [EXCLUDED] Hit: 0 | RR: 0.00
+======================================================================
+
+--------------------------------------------------
+      ENTERPRISE RAG PIPELINE EXPORT METRICS       
+--------------------------------------------------
+Total Operational Scope:    50 Queries
+Contamination Filtered out: 15 Queries
+Valid Adjusted Scope:       35 Queries
+--------------------------------------------------
+RAW Hit Rate@3:             51.42%
+RAW MRR:                    0.3155
+--------------------------------------------------
+ADJUSTED Hit Rate@3:        68.57%
+ADJUSTED MRR:               0.4333
+--------------------------------------------------

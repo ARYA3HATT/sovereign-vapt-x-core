@@ -1,0 +1,357 @@
+Query,Expected Target Text,Chunk_1,Chunk_2,Chunk_3
+"What is the optimal mitigation strategy for a vulnerability mapped to CWE-16 (Incorrect State Value), considering an average weighted exploitability score of 0.03 and an average weighted impact score of 2.27, when the historical data indicates a maximum incidence rate of 27.70% and an average coverage of 3.00%, assuming a real-world scenario where an attacker has already exploited this vulnerability in 15 out of the past 20 instances?","<table>
+  <tr>
+   <td>CWEs Mapped 
+   </td>
+   <td>Max Incidence Rate
+   </td>
+   <td>Avg Incidence Rate
+   </td>
+   <td>Max Coverage
+   </td>
+   <td>Avg Coverage
+   </td>
+   <td>Avg Weighted Exploit
+   </td>
+   <td>Avg Weighted Impact
+   </td>
+   <td>Total Occurrences
+   </td>
+   <td>Total CVEs
+   </td>
+  </tr>
+  <tr>
+   <td>16
+   </td>
+   <td>27.70%
+   </td>
+   <td>3.00%
+   </td>","failures continue to be a challenge to identify with only 11 Common Vulnerability and Exposures (CVEs) having the related CWEs. However, when tested and reported in the contributed data, this category has the highest average incidence rate at 5.19%. The relevant CWEs are *CWE-477: Use of Obsolete Function, CWE-1104: Use of Unmaintained Third Party Components*, CWE-1329: *Reliance on Component",to the CWEs in the dataset to use as Exploit and (Technical) Impact scoring for the other half of the risk equation.,to the CWEs in the dataset to use as Exploit and (Technical) Impact scoring for the other half of the risk equation.
+"What is the specific vulnerability that would be exposed if an attacker injects a malicious `<iframe src=""javascript:window.opener = null; window.open('https://evil.com/xss.php')"">` into a vulnerable web application, and how can a defense-in-depth approach incorporating Content Security Policy (CSP) directives and a web application firewall (WAF) effectively mitigate this attack?","* [CWE-1022 Use of Web Link to Untrusted Target with window.opener Access](https://cwe.mitre.org/data/definitions/1022.html)
+* [CWE-1125 Excessive Attack Surface](https://cwe.mitre.org/data/definitions/1125.html)","* [OWASP Automated Threats to Web Applications – OAT-014](https://owasp.org/www-project-automated-threats-to-web-applications/)
+* [PortSwigger: Server-side template injection](https://portswigger.net/kb/issues/00101080_serversidetemplateinjection)
+* [Awesome Fuzzing: a list of fuzzing resources](https://github.com/secfigo/Awesome-Fuzzing)","**Scenario #3:** An application puts all of their access control in their front-end. While the attacker cannot get to `https://example.com/app/admin_getappInfo` due to JavaScript code running in the browser, they can simply execute:
+
+
+```
+$ curl https://example.com/app/admin_getappInfo
+```
+
+
+from the command line.
+
+
+## References.","![OWASP Logo](../assets/TOP_10_logo_Final_Logo_Colour.png)
+
+# The Ten Most Critical Web Application Security Risks
+
+# Introduction
+
+Welcome to the 8th installment of the OWASP Top Ten! 
+
+A huge thank you to everyone who contributed data and perspectives in the survey. Without you, this installment would not have been possible. **THANK YOU!**
+
+
+## Introducing the OWASP Top 10:2025"
+"Here is a highly specific, complex penetration testing or threat-modeling question where this exact text is the perfect remediation answer:
+
+""Can an attacker exploiting the lack of comprehensive code reviews and peer review checklists in the development process successfully inject malicious JavaScript into the company's proprietary AngularJS-based login module without being detected, given that the developers only follow a 'bare minimum' coding standard and occasionally conduct secure code reviews?""","<td>Comprehensive
+   </td>
+  </tr>
+  <tr>
+   <td>Design and architecture
+   </td>
+   <td>Occasionally
+   </td>
+   <td>Yes
+   </td>
+  </tr>
+  <tr>
+   <td>Coding standard
+   </td>
+   <td>Bare minimum
+   </td>
+   <td>Yes
+   </td>
+  </tr>
+  <tr>
+   <td>Secure Code review
+   </td>
+   <td>Bare minimum
+   </td>
+   <td>Yes
+   </td>
+  </tr>
+  <tr>
+   <td>Peer review checklist
+   </td>","are implemented, which can only be done with interviews and requesting a sampling of effective incident responses. A static code analysis tool can look for the absence of logging, but it might be impossible to determine if business logic or access control is logging critical security breaches. Penetration testers may only be able to determine that they have invoked incident response in a test","*  Provide secure coding training to your software developers, and any other training you think will help them create more robust and secure applications.
+
+*  Code review, see [OWASP Cheat Sheet: Secure Code Review](https://cheatsheetseries.owasp.org/cheatsheets/Secure_Code_Review_Cheat_Sheet.html).","To balance that view, we use a community survey to ask application security and development practitioners on the front lines what they see as essential risks that may be underrepresented in the testing data."
+"What is the specific percentage of vulnerability mitigation rate that can be attributed to the introduction of automated code scanning tools for a hypothetical e-commerce platform, assuming a baseline scenario where 30% of vulnerabilities are introduced through third-party libraries and 20% through custom-developed code, and further assuming that metrics include adherence to security practices and activities, vulnerabilities introduced, vulnerabilities mitigated, application coverage, defect density by type and instance counts, etc.?","### 5. Provide Management Visibility:
+
+* Manage with metrics. Drive improvement and funding decisions based on the metrics and analysis data captured. Metrics include adherence to security practices and activities, vulnerabilities introduced, vulnerabilities mitigated, application coverage, defect density by type and instance counts, etc.","In 2017, we selected categories by incidence rate to determine likelihood, then ranked them by team discussion based on decades of experience for Exploitability, Detectability (also likelihood), and Technical Impact. For 2021, we used data for Exploitability and (Technical) Impact from the CVSSv2 and CVSSv3 scores in the National Vulnerability Database (NVD). For 2025, we continued the same","researchers dedicate time to identifying new vulnerabilities and developing new testing methods. It takes weeks to years to integrate these tests into tools and processes. By the time we can reliably test a weakness at scale, years may have passed. There are also important risks that we may never be able to reliably test and be present in the data. To balance that view, we use a community survey","once no matter how many times it is repeated in an application, while automated testing frameworks list every instance of a vulnerability as unique. We went from approximately 30 CWEs in 2017, to almost 400 CWEs in 2021, to 589 CWEs in this edition to analyze in the dataset. We plan to do additional data analysis as a supplement in the future. This significant increase in the number of CWEs"
+"Here is a highly specific, complex penetration testing or threat-modeling question where this exact text is the perfect remediation answer:
+
+""Can an authenticated user with read-write access to the HR module, located in the London office, exploit a previously unknown vulnerability in the custom-built Java-based employee performance evaluation system to gain elevated privileges and subsequently exfiltrate sensitive financial data stored on a shared network drive accessible only to authorized personnel?""","for the same software. It is critical to understand the risk to your organization based on the exposure of the application, the applicable threat agents by situation picture (for targeted and undirected attacks by business and location) and the individual business impacts.","Developers and QA staff should include functional access control in their unit and integration tests.
+
+
+## Example attack scenarios. 
+
+**Scenario #1:** The application uses unverified data in an SQL call that is accessing account information:
+
+
+```
+pstmt.setString(1, request.getParameter(""acct""));
+ResultSet results = pstmt.executeQuery( );
+```","## Example attack scenarios. 
+
+**Scenario #1:** A credential recovery workflow might include “questions and answers,” which is prohibited by NIST 800-63b, the OWASP ASVS, and the OWASP Top 10. Questions and answers cannot be trusted as evidence of identity, as more than one person can know the answers. Such functionality should be removed and replaced with a more secure design.","* Permitting viewing or editing someone else's account by providing its unique identifier (insecure direct object references)
+* An accessible API with missing access controls for POST, PUT, and DELETE.
+* Elevation of privilege. Acting as a user without being logged in or or gaining privileges beyond those expected of the logged in user (e.g. admin access)."
+"What is the most likely vulnerability that would be exploited by an attacker if a web application's database query string parameter `searchQuery` is not properly sanitized, allowing an attacker to inject malicious SQL code when searching for user input like "" OR 1=1 --"" within the application's search function, potentially leading to unauthorized access to sensitive data?","* [A05:2025 - Injection](A05_2025-Injection.md)
+* [A06:2025 - Insecure Design](A06_2025-Insecure_Design.md)
+* [A07:2025 - Authentication Failures](A07_2025-Authentication_Failures.md)
+* [A08:2025 - Software or Data Integrity Failures](A08_2025-Software_or_Data_Integrity_Failures.md)
+* [A09:2025 - Security Logging & Alerting Failures](A09_2025-Security_Logging_and_Alerting_Failures.md)","**Warning** these techniques involve parsing and escaping complex strings, making them error-prone and not robust in the face of minor changes to the underlying system. 
+
+## Example attack scenarios.
+
+**Scenario #1:** An application uses untrusted data in the construction of the following vulnerable SQL call:","```
+String query = ""SELECT * FROM accounts WHERE custID='"" + request.getParameter(""id"") + ""'"";
+```
+
+An attacker modifies the 'id' parameter value in their browser to send: `' OR '1'='1`. For example:
+
+```
+http://example.com/app/accountView?id=' OR '1'='1
+```","* User-supplied data is not validated, filtered, or sanitized by the application.
+* Dynamic queries or non-parameterized calls without context-aware escaping are used directly in the interpreter.
+* Unsanitized data is used within object-relational mapping (ORM) search parameters to extract additional, sensitive records."
+"Please provide the text, and I'll craft a challenging penetration testing or threat modeling question that can be perfectly addressed by the given text as the remediation answer.
+
+Waiting for the text...",## References.,## Example attack scenarios.,## Example attack scenarios.,## Example attack scenarios.
+"What is the most effective way to identify and mitigate a vulnerability where an application's error handling mechanism, upon encountering an unexpected input condition, returns a server-generated error message containing sensitive information (e.g., database credentials), instead of failing securely by returning a generic error page or logging the issue for later investigation?","* [CWE-550	Server-generated Error Message Containing Sensitive Information](https://cwe.mitre.org/data/definitions/550.html)
+* [CWE-636	Not Failing Securely ('Failing Open')](https://cwe.mitre.org/data/definitions/636.html)
+* [CWE-703	Improper Check or Handling of Exceptional Conditions](https://cwe.mitre.org/data/definitions/703.html)","In order to handle an exceptional condition properly we must plan for such situations (expect the worst). We must ‘catch’ every possible system error directly at the place where they occur and then handle it (which means do something meaningful to solve the problem and ensure we recover from the issue). As part of the handling, we should include throwing an error (to inform the user in an",**Scenario #2:** Sensitive data exposure via improper handling or database errors that reveals the full system error to the user. The attacker continues to force errors in order to use the sensitive system information to create a better SQL injection attack. The sensitive data in the user error messages are reconnaissance.,"throwing an error (to inform the user in an understandable way), logging of the event, as well as issuing an alert if we feel that is justified. We should also have a global exception handler in place in case there is ever something we have missed. Ideally, we would also have monitoring and/or observability tooling or functionality that watches for repeated errors or patterns that indicate an"
+"What would be the most effective mitigation strategy to prevent a malicious actor from exploiting the registration pathway of a web application, which allows users to register with varying levels of success (e.g., ""User already exists"", ""Username is taken"", etc.), without generating any suspicious login attempts that could trigger immediate password reset?","* Do not force human beings to rotate passwords unless you suspect breach. If you suspect breach, force password resets immediately. 
+
+* Ensure registration, credential recovery, and API pathways are hardened against account enumeration attacks by using the same messages for all outcomes (“Invalid username or password.”).","* Ensure all login, access control, and server-side input validation failures can be logged with sufficient user context to identify suspicious or malicious accounts and held for enough time to allow delayed forensic analysis.
+* Ensure that every part of your app that contains a security control is logged, whether it succeeds or fails.","* Implement weak password checks, such as testing new or changed passwords against the top 10,000 worst passwords list.
+
+* During new account creation and password changes validate against lists of known breached credentials (eg: using [haveibeenpwned.com](https://haveibeenpwned.com)).","* Permits automated attacks such as credential stuffing, where the attacker has a breached list of valid usernames and passwords. More recently this type of attack has been expanded to include hybrid password attacks credential stuffing (also known as password spray attacks), where the attacker uses variations or increments of spilled credentials to gain access, for instance trying Password1!,"
+"What is the most effective way to identify and remediate a vulnerability where an attacker can maintain a persistent session after changing their password, allowing them to bypass authentication and potentially access sensitive information without being detected?","* [CWE-384 Session Fixation](https://cwe.mitre.org/data/definitions/384.html)
+
+* [CWE-521 Weak Password Requirements](https://cwe.mitre.org/data/definitions/521.html)
+
+* [CWE-613 Insufficient Session Expiration](https://cwe.mitre.org/data/definitions/613.html)
+
+* [CWE-620 Unverified Password Change](https://cwe.mitre.org/data/definitions/620.html)","* Implement weak password checks, such as testing new or changed passwords against the top 10,000 worst passwords list.
+
+* During new account creation and password changes validate against lists of known breached credentials (eg: using [haveibeenpwned.com](https://haveibeenpwned.com)).","* Use a server-side, secure, built-in session manager that generates a new random session ID with high entropy after login. Session identifiers should not be in the URL, be securely stored in a secure cookie, and invalidated after logout, idle, and absolute timeouts.","* Do not force human beings to rotate passwords unless you suspect breach. If you suspect breach, force password resets immediately. 
+
+* Ensure registration, credential recovery, and API pathways are hardened against account enumeration attacks by using the same messages for all outcomes (“Invalid username or password.”)."
+"What is the vulnerability that arises when a web application's XML parser is not configured to prevent external entity (EE) expansion, and an attacker can inject a crafted XML file that references an external DTD, allowing for remote code execution through the exploitation of an unvalidated or insufficiently validated user-controlled input in the form of an HTTP request parameter?","* [CWE-611 Improper Restriction of XML External Entity Reference](https://cwe.mitre.org/data/definitions/611.html)
+
+* [CWE-614 Sensitive Cookie in HTTPS Session Without 'Secure' Attribute](https://cwe.mitre.org/data/definitions/614.html)
+
+* [CWE-776 Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion')](https://cwe.mitre.org/data/definitions/776.html)",the attacker can redirect code execution to their payload.,"of all parameters, headers, URL, cookies, JSON, SOAP, and XML data inputs. The addition of static (SAST), dynamic (DAST), and interactive (IAST) application security testing tools into the CI/CD pipeline can also be helpful to identify injection flaws before production deployment.","**Warning** these techniques involve parsing and escaping complex strings, making them error-prone and not robust in the face of minor changes to the underlying system. 
+
+## Example attack scenarios.
+
+**Scenario #1:** An application uses untrusted data in the construction of the following vulnerable SQL call:"
+"Here's the question:
+
+""Assuming an attacker has gained access to a sensitive database through a recently patched SQL injection vulnerability, what would be the most effective way to detect and prevent data exfiltration by modifying the existing score table schema and leveraging a combination of row-level security policies, fine-grained access controls, and real-time anomaly detection algorithms?""",## Score table.,Scripting (high frequency/low impact) to SQL Injection (low frequency/high impact) vulnerabilities.,**Scenario #2:** Sensitive data exposure via improper handling or database errors that reveals the full system error to the user. The attacker continues to force errors in order to use the sensitive system information to create a better SQL injection attack. The sensitive data in the user error messages are reconnaissance.,"**Warning** these techniques involve parsing and escaping complex strings, making them error-prone and not robust in the face of minor changes to the underlying system. 
+
+## Example attack scenarios.
+
+**Scenario #1:** An application uses untrusted data in the construction of the following vulnerable SQL call:"
+"What is the vulnerability that arises when an authentication cookie, storing both the username and password for a web application's administrator interface, is transmitted in cleartext and stored unhashed on the server-side, allowing an attacker to read and modify the cookie contents to gain unauthorized access?","* [CWE-15 External Control of System or Configuration Setting](https://cwe.mitre.org/data/definitions/15.html)
+
+* [CWE-16 Configuration](https://cwe.mitre.org/data/definitions/16.html)
+
+* [CWE-260 Password in Configuration File](https://cwe.mitre.org/data/definitions/260.html)
+
+* [CWE-315 Cleartext Storage of Sensitive Information in a Cookie](https://cwe.mitre.org/data/definitions/315.html)","## Description. 
+
+When an attacker is able to trick a system into recognizing an invalid or incorrect user as legitimate, this vulnerability is present. There may be authentication weaknesses if the application:","* Allows use of weak or ineffective fallbacks if multi-factor authentication is not available. 
+
+* Exposes session identifier in the URL, a hidden field, or another insecure location that is accessible to the client.
+
+* Reuses the same session identifier after successful login.","**Scenario #1**: A site doesn't use or enforce TLS for all pages or supports weak encryption. An attacker monitors network traffic (e.g., at an insecure wireless network), downgrades connections from HTTPS to HTTP, intercepts requests, and steals the user's session cookie. The attacker then replays this cookie and hijacks the user's (authenticated) session, accessing or modifying the user's"
+"What would be the most effective countermeasure against an attacker who has already obtained a valid username and password pair, given that the system does not have multi-factor authentication enabled and no default credentials are set, but the passwords can still be brute-forced or reused?","## How to prevent. 
+
+* Where possible, implement and enforce use of multi-factor authentication to prevent automated credential stuffing, brute force, and stolen credential reuse attacks.
+
+* Where possible, encourage and enable the use of password managers, to help users make better choices.
+
+* Do not ship or deploy with any default credentials, particularly for admin users.","* Implement weak password checks, such as testing new or changed passwords against the top 10,000 worst passwords list.
+
+* During new account creation and password changes validate against lists of known breached credentials (eg: using [haveibeenpwned.com](https://haveibeenpwned.com)).","* Permits automated attacks such as credential stuffing, where the attacker has a breached list of valid usernames and passwords. More recently this type of attack has been expanded to include hybrid password attacks credential stuffing (also known as password spray attacks), where the attacker uses variations or increments of spilled credentials to gain access, for instance trying Password1!,","**Scenario #2:** Most successful authentication attacks occur due to the continued use of passwords as the sole authentication factor. Once considered best practices, password rotation and complexity requirements encourage users to both reuse passwords and use weak passwords. Organizations are recommended to stop these practices per NIST 800-63 and to enforce use of multi-factor authentication on"
+"What is the most effective way to prevent a malicious actor from exploiting a vulnerable JavaScript library in a web application's frontend, allowing them to inject arbitrary HTML code into the page and potentially gain unauthorized access to sensitive user data?","# A08:2025 Software or Data Integrity Failures ![icon](../assets/TOP_10_Icons_Final_Software_and_Data_Integrity_Failures.png){: style=""height:80px;width:80px"" align=""right""}
+
+## Background.","* Violation of the principle of least privilege, commonly known as deny by default, where access should only be granted for particular capabilities, roles, or users, but is available to anyone.
+* Bypassing access control checks by modifying the URL (parameter tampering or force browsing), internal application state, or the HTML page, or by using an attack tool that modifies API requests.",the attacker can redirect code execution to their payload.,"**Scenario #3:** An application puts all of their access control in their front-end. While the attacker cannot get to `https://example.com/app/admin_getappInfo` due to JavaScript code running in the browser, they can simply execute:
+
+
+```
+$ curl https://example.com/app/admin_getappInfo
+```
+
+
+from the command line.
+
+
+## References."
+"Here's a penetration testing/threat-modeling question where the provided text is the perfect remediation answer:
+
+""What are the specific, measurable steps that can be taken to ensure seamless integration of security controls into current SDLC phases, such that developers and operations teams adopt secure practices without disrupting existing workflows?""","* Establish an application security training curriculum that is required and targeted to different development roles and topics.
+
+
+### 3. Integrate Security into Existing Processes:
+
+* Define and integrate secure implementation and verification activities into existing development and operational processes.","* For new software, add one or more security activities to each phase of the system development life cycle (SDLC). Below we offer many suggestions of what you can do below. Ensure you perform these new activities on every new project or software initiative, this way you will know each new piece of software will be delivered at an acceptable security posture for your organizations.","* Negotiate the requirements with internal or external developers, including guidelines and security requirements with respect to your security program, e.g. SDLC, best practices.
+
+*  Rate the fulfillment of all technical requirements, including a planning and design phase.
+
+*  Negotiate all technical requirements, including design, security, and service level agreements (SLA).","* Write unit and integration tests to validate that all critical flows are resistant to the threat model. Compile use-cases *and* misuse-cases for each tier of your application.
+* Segregate tier layers on the system and network layers, depending on the exposure and protection needs
+* Segregate tenants robustly by design throughout all tiers"
+"What would be the optimal configuration for a containerized microservice that utilizes an open-source logging library from a reputable third-party source, when deployed within a Kubernetes cluster with network policies enforcing east-west traffic segmentation, to prevent potential information disclosure and maintain compliance with relevant security standards?","* components from untrusted sources, across any part of the tech stack, are used in or can impact on production environments.","* Ensure that logs are generated in a format that log management solutions can easily consume.
+* Ensure log data is encoded correctly to prevent injections or attacks on the logging or monitoring systems.
+* Ensure all transactions have an audit trail with integrity controls to prevent tampering or deletion, such as append-only database tables or similar.","* A segmented application architecture provides effective and secure separation between components or tenants, with segmentation, containerization, or cloud security groups (ACLs).
+* Sending security directives to clients, e.g., Security Headers.
+* An automated process to verify the effectiveness of the configurations and settings in all environments.","functionality needed to induce appropriate action on relevant logging events. Great logging with no alerting is of minimal value in identifying security incidents. This category will always be underrepresented in the data, and was again voted into a position in the list from the community survey participants."
+"Here is a penetration testing question that requires the exact text as the remediation answer:
+
+""What security best practice should be implemented to ensure software developers are equipped with the knowledge and skills necessary to write secure code, thereby reducing the likelihood of vulnerabilities being introduced during the development process, and what specific resources can be leveraged to achieve this goal?""","*  Provide secure coding training to your software developers, and any other training you think will help them create more robust and secure applications.
+
+*  Code review, see [OWASP Cheat Sheet: Secure Code Review](https://cheatsheetseries.owasp.org/cheatsheets/Secure_Code_Review_Cheat_Sheet.html).","* Provide security testing tools (fuzzers, DAST, etc.), a safe place to test, and training on how to use them, OR do the testing for them OR hire a tester
+
+*  If you require a high level of assurance, consider a formal penetration test, as well as stress testing and performance testing.","* Establish an application security training curriculum that is required and targeted to different development roles and topics.
+
+
+### 3. Integrate Security into Existing Processes:
+
+* Define and integrate secure implementation and verification activities into existing development and operational processes.","Secure software requires a secure development lifecycle, a secure design pattern, a paved road methodology, a secure component library, appropriate tooling, threat modeling, and incident post-mortems that are used to improve the process. Reach out to your security specialists at the beginning of a software project, throughout the project, and for ongoing software maintenance. Consider leveraging"
+"What is the probability of successful exploitation of a sensitive data encryption mechanism using an ECDSA key pair with a 256-bit private key, if an attacker has access to the public key and can exploit a vulnerable implementation of the Elliptic Curve Digital Signature Algorithm (ECDSA) signature verification process, specifically by injecting a maliciously crafted signature that matches the expected hash value for a given plaintext message?","# A04:2025 Cryptographic Failures ![icon](../assets/TOP_10_Icons_Final_Crypto_Failures.png){: style=""height:80px;width:80px"" align=""right""}
+
+
+
+## Background.",the attacker can redirect code execution to their payload.,"Moving down two positions to #4, this weakness focuses on failures related to the lack of cryptography, insufficiently strong cryptography, leaking of cryptographic keys, and related errors. Three of the most common Common Weakness Enumerations (CWEs) in this risk involved the use of a weak pseudo-random number generator: *CWE-327 Use of a Broken or Risky Cryptographic Algorithm, CWE-331:",**Scenario #2:** Sensitive data exposure via improper handling or database errors that reveals the full system error to the user. The attacker continues to force errors in order to use the sensitive system information to create a better SQL injection attack. The sensitive data in the user error messages are reconnaissance.
+"Here is a highly specific, complex penetration testing question that this text is the perfect remediation answer:
+
+""Can you identify and exploit an insecure error handling mechanism in our web application's API endpoint /api/users/search?q=, which returns a JSON response with a 404 status code when searching for non-existent user IDs, allowing an attacker to deduce valid usernames by analyzing the error message format and content?""","* [OWASP Testing Guide: Testing for Error Codes](https://owasp.org/www-project-web-security-testing-guide/stable/4-Web_Application_Security_Testing/08-Testing_for_Error_Handling/01-Testing_For_Improper_Error_Handling)
+* [Application Security Verification Standard V13 Configuration](https://github.com/OWASP/ASVS/blob/master/5.0/en/0x22-V13-Configuration.md)","## Description. 
+
+When an attacker is able to trick a system into recognizing an invalid or incorrect user as legitimate, this vulnerability is present. There may be authentication weaknesses if the application:",**Scenario #2:** Sensitive data exposure via improper handling or database errors that reveals the full system error to the user. The attacker continues to force errors in order to use the sensitive system information to create a better SQL injection attack. The sensitive data in the user error messages are reconnaissance.,"for repeated errors or patterns that indicate an on-going attack, that could issue a response, defense, or blocking of some kind. This can help us block and respond to scripts and bots that focus on our error handling weaknesses."
+"Here is a highly specific, complex penetration testing or threat-modeling question where this exact text is the perfect remediation answer:
+
+""An attacker has identified a vulnerability in our newly developed AI-powered chatbot's natural language processing (NLP) module, which allows them to inject malicious intent into user requests. What process or policy should be in place to ensure that developers are aware of and avoid using third-party NLP libraries with unverified security patches, thereby preventing an attacker from exploiting this vulnerability?""",* Implement policies and processes as part of your SDLC to inform developers (and all employees) of how they should and should not use AI within your organization.,"* Create a list of good and effective prompts, that take IT security best practices into account. Ideally they should also consider your internal secure coding guidelines. Developers can use this prompts as a starting point for their programs.
+* AI is likely to become part of each phase of your system development life cycle, both how to use it effectively and safely. Use it wisely.","data to public GitHub repositories. The malware would also detect npm tokens in the victim environment, and automatically use them to push malicious versions of any accessible package. The worm reached over 500 package versions before being disrupted by npm.  This supply chain attack was advanced, fast-spreading, and damaging, and by targeting developer machines it demonstrated developers","*  Provide them a private AI to use, ideally set up with a RAG server full of useful security documentation, prompts your team has written for better outcomes, and an MCP server that calls the security tooling of choice for your org. Teach them how to use AI safely, because they are going to do it whether you like it or not.
+
+
+### Establish Continuous Application Security Testing:"
+"What is the most effective exploit vector that could be used to bypass the authentication mechanism of a web application, assuming an attacker has already obtained a valid session cookie and can manipulate HTTP requests, given the presence of the ""X-Frame-Options"" header set to ""SAMEORIGIN"", and considering the possibility of a vulnerable version of the Apache Struts framework being used in the backend?",![Mapping](../assets/2025-mappings.png),"* Allows use of weak or ineffective fallbacks if multi-factor authentication is not available. 
+
+* Exposes session identifier in the URL, a hidden field, or another insecure location that is accessible to the client.
+
+* Reuses the same session identifier after successful login.","and many modern frameworks now come with standard and effective security controls for authorization, validation, CSRF prevention, etc.","This adjusting of password attempts is called a hybrid credential stuffing attack or a password spray attack, and they can be even more effective than the traditional version. If an application does not implement defences against automated threats (brute force, scripts, or bots) or credential stuffing, the application can be used as a password oracle to determine if the credentials are valid and"
+"""What is the most effective way to exploit a misconfigured authentication server utilizing an outdated OpenID Connect implementation, allowing an attacker to bypass multi-factor authentication and gain access to sensitive resources?""","remains important, but the increased use of standardized frameworks for authentication appears to be having beneficial effects on the occurrences of authentication failures.","## How to prevent. 
+
+* Where possible, implement and enforce use of multi-factor authentication to prevent automated credential stuffing, brute force, and stolen credential reuse attacks.
+
+* Where possible, encourage and enable the use of password managers, to help users make better choices.
+
+* Do not ship or deploy with any default credentials, particularly for admin users.","**Scenario #2:** Most successful authentication attacks occur due to the continued use of passwords as the sole authentication factor. Once considered best practices, password rotation and complexity requirements encourage users to both reuse passwords and use weak passwords. Organizations are recommended to stop these practices per NIST 800-63 and to enforce use of multi-factor authentication on","* Allows use of weak or ineffective fallbacks if multi-factor authentication is not available. 
+
+* Exposes session identifier in the URL, a hidden field, or another insecure location that is accessible to the client.
+
+* Reuses the same session identifier after successful login."
+"Here is the question:
+
+""During a penetration test of a critical infrastructure's industrial control system, what would be the most effective remediation strategy for mitigating the risk associated with CWE-704: Diverted Redirect, which occurs when an unhandled exception in a PLC causes it to indefinitely redirect the process flow to an unauthorized state?""","* **[A10:2025 - Mishandling of Exceptional Conditions](A10_2025-Mishandling_of_Exceptional_Conditions.md)** is a new category for 2025. This category contains 24 CWEs focusing on improper error handling, logical errors, failing open, and other related scenarios stemming from abnormal conditions that systems may encounter.","* [CWE-693 Protection Mechanism Failure](https://cwe.mitre.org/data/definitions/693.html)
+
+* [CWE-799 Improper Control of Interaction Frequency](https://cwe.mitre.org/data/definitions/799.html)
+
+* [CWE-807 Reliance on Untrusted Inputs in a Security Decision](https://cwe.mitre.org/data/definitions/807.html)","This is a renaming of 2021’s Denial of Service. That was renamed as it described a symptom rather than a root cause. This category focuses on CWEs that describe weaknesses that are related to resilience issues. The scoring of this category was very close with A10:2025-Mishandling of Exceptional Conditions. Relevant CWEs include: *CWE-400 Uncontrolled Resource Consumption, CWE-409 Improper","* [CWE-159 Improper Handling of Invalid Use of Special Elements](https://cwe.mitre.org/data/definitions/159.html)
+
+* [CWE-470 Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')](https://cwe.mitre.org/data/definitions/470.html)
+
+* [CWE-493 Critical Public Variable Without Final Modifier](https://cwe.mitre.org/data/definitions/493.html)"
+"Here is the penetration testing/threat-modeling question:
+
+""What would happen if an attacker were able to exploit an unknown or newly discovered vulnerability type, and how could you use manual testing and creative exploitation techniques to uncover and demonstrate the attack vector before it's incorporated into automated scanning tools?""","The results in the data are largely limited to what the industry can test for in an automated fashion. Talk to a seasoned AppSec professional, and they will tell you about stuff they find and trends they see that aren't yet in the data. It takes time for people to develop testing methodologies for certain vulnerability types and then more time for those tests to be automated and run against a","are implemented, which can only be done with interviews and requesting a sampling of effective incident responses. A static code analysis tool can look for the absence of logging, but it might be impossible to determine if business logic or access control is logging critical security breaches. Penetration testers may only be able to determine that they have invoked incident response in a test",## Example attack scenarios.,## Example attack scenarios.
+"Please provide the text, I'll craft a complex penetration testing/threat modeling question that perfectly matches as the remediation answer.",## Description.,"<table>
+  <tr>
+   <td>
+    <strong>Threat Agents</strong>
+   </td>
+   <td>
+    <strong>Attack \
+Vectors</strong>
+   </td>
+   <td>
+    <strong>Exploitability</strong>
+   </td>
+   <td>
+    <strong>Likelihood of Missing Security</strong>
+<p style=""text-align: center"">
+
+    <strong>Controls</strong>
+   </td>
+   <td>
+    <strong>Technical</strong>
+<p style=""text-align: center"">",## Example attack scenarios.,## Example attack scenarios.
+"What is the likelihood of a successful exploitation of CWE-24, assuming an attacker has compromised an internal network segment and can leverage the identified 1.13% average incidence rate to pivot to other vulnerable systems, given that the maximum coverage of 55.62% indicates a significant portion of the infrastructure is affected?","<table>
+  <tr>
+   <td>CWEs Mapped 
+   </td>
+   <td>Max Incidence Rate
+   </td>
+   <td>Avg Incidence Rate
+   </td>
+   <td>Max Coverage
+   </td>
+   <td>Avg Coverage
+   </td>
+   <td>Avg Weighted Exploit
+   </td>
+   <td>Avg Weighted Impact
+   </td>
+   <td>Total Occurrences
+   </td>
+   <td>Total CVEs
+   </td>
+  </tr>
+  <tr>
+   <td>24
+   </td>
+   <td>2.96%
+   </td>
+   <td>1.13%
+   </td>
+   <td>55.62%","For the incidence rate, we calculated the percentage of applications vulnerable to each CWE from the population tested by an org for a period of time. As a reminder, we are not using frequency (or how many times an issue appears in an application), we are interested in what percentage of the population of applications were found to have each CWE.","failures continue to be a challenge to identify with only 11 Common Vulnerability and Exposures (CVEs) having the related CWEs. However, when tested and reported in the contributed data, this category has the highest average incidence rate at 5.19%. The relevant CWEs are *CWE-477: Use of Obsolete Function, CWE-1104: Use of Unmaintained Third Party Components*, CWE-1329: *Reliance on Component","For coverage we look at the percentage of applications tested by all organizations for a given CWE. The higher the calculated coverage, the stronger the assurance that the incidence rate is accurate as the sample size is more representative of the population."
+"""Can a custom-built fuzzer, utilizing a combination of American Fuzzy Lop's AFL-FAST algorithm and a modified version of the Sulley framework, effectively identify and exploit a previously unknown vulnerability in a target web application's authentication token validation logic, assuming a test environment is set up with a realistic replica of the production infrastructure, including a simulated load balancer and redundant database cluster?""","* Provide security testing tools (fuzzers, DAST, etc.), a safe place to test, and training on how to use them, OR do the testing for them OR hire a tester
+
+*  If you require a high level of assurance, consider a formal penetration test, as well as stress testing and performance testing.","* [OWASP Automated Threats to Web Applications – OAT-014](https://owasp.org/www-project-automated-threats-to-web-applications/)
+* [PortSwigger: Server-side template injection](https://portswigger.net/kb/issues/00101080_serversidetemplateinjection)
+* [Awesome Fuzzing: a list of fuzzing resources](https://github.com/secfigo/Awesome-Fuzzing)","* [OWASP community pages: Memory leak,](https://owasp.org/www-community/vulnerabilities/Memory_leak) [Doubly freeing memory,](https://owasp.org/www-community/vulnerabilities/Doubly_freeing_memory) [& Buffer Overflow](https://owasp.org/www-community/vulnerabilities/Buffer_Overflow)
+* [Awesome Fuzzing: a list of fuzzing resources](https://github.com/secfigo/Awesome-Fuzzing)",and [ORM Injection](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/07-Input_Validation_Testing/05.7-Testing_for_ORM_Injection)
+"What is the most effective way to prevent a malicious attacker from exploiting a vulnerable configuration setting in an enterprise-level SAML-based identity provider, utilizing an external XML parser to handle authentication requests, while simultaneously ensuring that XML external entity (XXE) references are properly restricted and validated against a whitelist of trusted schemas?",moving up. Notable CWEs included are *CWE-16 Configuration* and *CWE-611 Improper Restriction of XML External Entity Reference (XXE)*.,"Without a concerted, repeatable application security configuration hardening process, systems are at a higher risk.
+
+
+## How to prevent. 
+
+Secure installation processes should be implemented, including:","## How to prevent. 
+
+* Where possible, implement and enforce use of multi-factor authentication to prevent automated credential stuffing, brute force, and stolen credential reuse attacks.
+
+* Where possible, encourage and enable the use of password managers, to help users make better choices.
+
+* Do not ship or deploy with any default credentials, particularly for admin users.","* Ideally, use a premade, well-trusted system to handle authentication, identity, and session management. Transfer this risk whenever possible by buying and utilizing a hardened and well tested system.
+
+* Verify the intended use of provided credentials, e.g. for JWTs validate `aud`, `iss` claims and scopes
+
+
+## Example attack scenarios."
